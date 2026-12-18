@@ -1,0 +1,368 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Gokarna: temples and beaches, a weekend from Hyderabad</title>
+<meta name="description" content="A one-page guide to Gokarna for weekend travellers from Hyderabad: the Mahabaleshwar Temple, Om Beach and Mirjan Fort.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%230D1B2A'/%3E%3Ccircle cx='16' cy='16' r='7' fill='%23B08D57'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&family=Jost:wght@400;500&display=swap" rel="stylesheet">
+<script>if((!matchMedia("(prefers-reduced-motion: reduce)").matches||/[?&]motion/.test(location.search))&&"IntersectionObserver" in window)document.documentElement.classList.add("js")</script>
+<style>
+/* ---------- Design tokens ---------- */
+:root{
+  --ink:#0D1B2A;      /* deep navy */
+  --night:#14263A;    /* lighter navy */
+  --ivory:#F4EFE4;    /* page background */
+  --brass:#B08D57;    /* antique brass accent */
+  --text:#1C2733;
+  --muted:#566170;
+  --serif:'Cormorant Garamond',Georgia,'Times New Roman',serif;
+  --sans:'Jost',system-ui,-apple-system,'Segoe UI',sans-serif;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:72px;color-scheme:light}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+body{font:400 17px/1.65 var(--sans);color:var(--text);background:var(--ivory);-webkit-font-smoothing:antialiased}
+h1,h2,h3{font-family:var(--serif);font-weight:500;line-height:1.08;letter-spacing:-.01em}
+h1{font-size:clamp(46px,10vw,108px)}
+h2{font-size:clamp(34px,5.5vw,58px)}
+h3{font-size:clamp(32px,4vw,46px)}
+a{color:inherit}
+:focus-visible{outline:2px solid var(--brass);outline-offset:4px}
+.wrap{width:min(1120px,100% - 48px);margin-inline:auto}
+
+/* ---------- Hero ---------- */
+.hero{position:relative;min-height:100vh;min-height:100svh;display:flex;align-items:flex-end;color:var(--ivory);background:var(--ink);overflow:hidden;isolation:isolate}
+.hero-art{position:absolute;inset:0;width:100%;height:100%;z-index:-2}
+.hero::after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(to top,rgba(7,17,27,.94),rgba(7,17,27,.66) 55%,rgba(7,17,27,.5))}
+.top{position:absolute;top:0;left:0;right:0;padding-block:24px;z-index:2}
+.top .wrap{display:flex;justify-content:space-between;align-items:center}
+.mark{font:600 30px/1 var(--serif);text-decoration:none}
+.top a:not(.mark){font-size:15px;text-decoration:none;border-bottom:1px solid var(--brass);padding-block:8px}
+.hero #top{padding-block:120px 72px}
+.hero h1{max-width:11ch;text-shadow:0 2px 24px rgba(7,17,27,.45)}
+.hero p{max-width:34ch;margin:24px 0 40px;font-size:19px;opacity:.92}
+.btn{display:inline-flex;align-items:center;min-height:52px;padding:0 32px;background:var(--brass);color:var(--ink);font-weight:500;letter-spacing:.02em;text-decoration:none;border:1px solid var(--brass);transition:background .2s,color .2s}
+.btn:hover{background:transparent;color:var(--ivory)}
+
+/* ---------- Highlights ---------- */
+.highlights{padding-block:96px 48px}
+.intro{max-width:46ch;margin-bottom:48px}
+.intro p{margin-top:16px;color:var(--muted)}
+.row{display:grid;gap:24px;padding-block:40px;border-top:1px solid rgba(176,141,87,.55)}
+.row figure{aspect-ratio:4/5;overflow:hidden;background:var(--night)}
+/* To use a real photo, replace the <svg> inside a <figure> with:
+   <img src="images/your-photo.jpg" alt="..." loading="lazy"> */
+.row svg,.row img{display:block;width:100%;height:100%;object-fit:cover}
+.row p{max-width:44ch;margin-top:16px}
+.meta{font-size:15px;color:var(--muted)}
+@media (min-width:800px){
+  .row{grid-template-columns:1fr 1fr;gap:88px;align-items:center;padding-block:72px}
+  .row figure{aspect-ratio:1}
+  .list .row:nth-child(even) figure{order:2}
+}
+
+/* ---------- Practical tip ---------- */
+.tip{background:var(--ink);color:var(--ivory);padding-block:96px}
+.box{border:1px solid var(--brass);padding:clamp(28px,6vw,72px);max-width:860px}
+.box p{margin-top:20px;max-width:52ch;opacity:.9}
+.box p+p{margin-top:12px}
+
+/* ---------- Footer ---------- */
+footer{background:var(--night);color:rgba(244,239,228,.75);padding-block:40px;font-size:14px}
+footer p{max-width:70ch}
+footer p+p{margin-top:8px}
+
+/* ---------- Photo slots: add files to /images and they appear automatically ---------- */
+.photo{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.row figure{position:relative}
+.hero .photo{z-index:-2}
+.hero .facts{max-width:none;margin:20px 0 0;font-size:15px;opacity:.8}
+
+/* ---------- Sticky bar (appears after the hero) ---------- */
+.bar{position:fixed;top:0;left:0;right:0;z-index:10;background:rgba(13,27,42,.95);color:var(--ivory);transform:translateY(-100%);visibility:hidden;transition:transform .3s,visibility .3s}
+.bar.on{transform:none;visibility:visible}
+.bar .wrap{display:flex;justify-content:space-between;align-items:center;min-height:60px}
+.bar .mark{font-size:24px}
+.bar nav{display:flex;gap:24px}
+.bar nav a{font-size:15px;text-decoration:none;padding-block:8px}
+
+/* ---------- Weekend plan ---------- */
+.plan{padding-block:48px 96px}
+.days{display:grid;gap:32px;margin-top:40px}
+.day{border-top:1px solid var(--brass);padding-top:20px}
+.day h3{font-size:clamp(28px,3vw,34px)}
+.day p{margin-top:8px;color:var(--muted);max-width:36ch}
+@media (min-width:800px){.days{grid-template-columns:repeat(3,1fr);gap:48px}}
+
+/* ---------- Motion: runs only when JS is on and reduced motion is off ---------- */
+@keyframes rise{from{opacity:0;transform:translateY(28px)}}
+.js .hero h1,.js .hero p,.js .hero .btn{animation:rise 1.1s cubic-bezier(.2,.7,.2,1) backwards}
+.js .hero h1{animation-delay:.1s}.js .hero p{animation-delay:.35s}.js .hero .btn{animation-delay:.55s}.js .hero .facts{animation-delay:.7s}
+.js .hero .hero-art,.js .hero .photo{transform:translate3d(0,var(--hy,0px),0) scale(1.04);will-change:transform}
+.js .hero #top{transform:translate3d(0,var(--ty,0px),0);opacity:var(--to,1)}
+.js .reveal{opacity:0;transform:translateY(32px);transition:opacity .9s cubic-bezier(.2,.7,.2,1),transform .9s cubic-bezier(.2,.7,.2,1)}
+.js .reveal.in{opacity:1;transform:none}
+.js .day:nth-child(2){transition-delay:.12s}.js .day:nth-child(3){transition-delay:.24s}
+.js .row figure{clip-path:inset(10% 6%);transition:clip-path 1.3s cubic-bezier(.2,.7,.2,1),transform .4s ease-out}
+.js .row figure.in{clip-path:inset(0)}
+.js .row .slide>svg,.js .row .slide>img{transform:translate3d(0,var(--py,0px),0) scale(1.2)}
+.row figure::after{content:"";position:absolute;inset:0;pointer-events:none;opacity:0;transition:opacity .3s;background:radial-gradient(circle at var(--gx,50%) var(--gy,50%),rgba(244,239,228,.22),transparent 55%)}
+.row figure:hover::after{opacity:1}
+.bar::after{content:"";position:absolute;left:0;bottom:0;height:2px;width:100%;background:var(--brass);transform-origin:0 50%;transform:scaleX(var(--p,0))}
+
+/* ---------- Photo galleries (swipe on phones, arrows on desktop) ---------- */
+.track{display:flex;height:100%;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;-webkit-overflow-scrolling:touch}
+.track::-webkit-scrollbar{display:none}
+.slide{position:relative;flex:0 0 100%;height:100%;overflow:hidden;scroll-snap-align:center}
+.ctrl{position:absolute;right:12px;bottom:12px;z-index:2;display:flex;align-items:center;gap:4px;background:rgba(13,27,42,.78);color:var(--ivory);font-size:14px}
+.ctrl[hidden]{display:none}
+.ctrl button{width:44px;height:44px;border:0;background:none;color:inherit;font:400 26px/1 var(--serif);cursor:pointer}
+.ctrl button:hover{color:var(--brass)}
+.count{min-width:42px;text-align:center}
+</style>
+</head>
+<body>
+
+<div class="bar" id="bar"><div class="wrap"><a class="mark" href="#hero">Gokarna</a><nav><a href="#highlights">Highlights</a><a href="#plan">Weekend</a></nav></div></div>
+
+<header class="hero" id="hero">
+  <!-- Hero artwork: original SVG, drawn in code -->
+  <svg class="hero-art" viewBox="0 0 1200 800" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+    <defs>
+      <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0B1724"/><stop offset=".45" stop-color="#1D3A47"/><stop offset=".65" stop-color="#B08D57"/></linearGradient>
+      <linearGradient id="sea" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2E5B5A"/><stop offset="1" stop-color="#0B1724"/></linearGradient>
+    </defs>
+    <rect width="1200" height="800" fill="url(#sky)"/>
+    <circle cx="760" cy="480" r="64" fill="#F4E3BE" opacity=".92"/>
+    <rect y="520" width="1200" height="280" fill="url(#sea)"/>
+    <path d="M680 536h160M706 558h108M730 584h60M748 612h24" stroke="#F4E3BE" stroke-width="3" opacity=".45"/>
+    <path d="M0 560C120 520 220 470 330 500c90 24 130 80 90 300H0z" fill="#07111B"/>
+    <path d="M1200 610c-90-30-160-90-260-80-60 6-90 40-70 270h330z" fill="#0A1622"/>
+    <g stroke="#050D15" fill="none" stroke-linecap="round">
+      <path d="M250 520C262 450 258 400 240 350" stroke-width="9"/>
+      <path d="M240 350q-50-30-100-5M240 350q-30-50-90-60M240 350q20-55 80-65M240 350q50-25 105 0M240 350q-5 40-45 70" stroke-width="5"/>
+    </g>
+  </svg>
+  <img class="photo" src="https://framerusercontent.com/images/OG3LkcAMKDc34uxqU3ReQOWobE.webp" alt="Om Beach coastline with green headlands and Arabian Sea" onerror="this.remove()">
+
+  <div class="top">
+    <div class="wrap">
+      <a class="mark" href="#hero">Gokarna</a>
+      <a href="#highlights">Highlights</a>
+    </div>
+  </div>
+
+  <div class="wrap" id="top">
+    <h1>Gokarna: temples and tides, a weekend from Hyderabad</h1>
+    <p>Take the overnight bus on Friday. By Saturday morning you are at an ancient shrine, and by afternoon on a quiet beach.</p>
+    <a class="btn" href="#highlights">See the highlights</a>
+    <p class="facts">About 650 km from Hyderabad, 12 to 13 hours by overnight bus.</p>
+  </div>
+</header>
+
+<main>
+  <section class="highlights" id="highlights">
+    <div class="wrap">
+      <div class="intro reveal">
+        <h2>Three places worth the journey</h2>
+        <p>Gokarna is a pilgrim town on the Karnataka coast, with calm beaches close by and a 16th-century fort a short ride away.</p>
+      </div>
+
+      <div class="list">
+        <article class="row">
+          <figure class="gallery">
+            <div class="track" tabindex="0" role="group" aria-label="Mahabaleshwar Temple in Gokarna photos">
+              <div class="slide">
+                <svg viewBox="0 0 400 500" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+              <defs><linearGradient id="g1" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#E6D3AA"/><stop offset="1" stop-color="#B08D57"/></linearGradient></defs>
+              <rect width="400" height="500" fill="url(#g1)"/>
+              <g fill="#0D1B2A">
+                <rect x="90" y="400" width="220" height="100"/>
+                <path d="M110 400l25-70h130l25 70zM135 330l20-60h90l20 60zM155 270l17-50h56l17 50zM172 220l14-40h28l14 40zM186 180q14-50 28 0z"/>
+                <rect x="198" y="112" width="4" height="34"/>
+              </g>
+              <g stroke="#B08D57" stroke-width="2"><path d="M120 382h160M142 312h116M160 254h80M176 206h48"/></g>
+              <rect x="180" y="440" width="40" height="60" rx="20" fill="#B08D57"/>
+            </svg>
+                <img class="photo" src="https://upload.wikimedia.org/wikipedia/commons/6/6f/Mahabaleshwara_Temple.JPG" alt="Moss-covered stone temple courtyard with a water tank and fountain" loading="lazy" onerror="this.remove()">
+              </div>
+              <div class="slide"><svg viewBox="0 0 400 500" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><rect width="400" height="500" fill="#14263A"/><path d="M170 500V300q30-70 60 0v200z" fill="#B08D57"/><g fill="#0D1B2A"><path d="M0 500V120h70v380zM330 120h70v380h-70zM70 500V200h45v300zM285 200h45v300h-45zM115 500V260h30v240zM255 260h30v240h-30z"/></g><path d="M0 120q200-110 400 0" fill="none" stroke="#B08D57" stroke-width="3"/><circle cx="200" cy="96" r="6" fill="#F4E3BE"/></svg><img class="photo" src="https://commons.wikimedia.org/wiki/Special:Redirect/file/Dravidian%20style%20Gopura%20of%20Mahabaleshwar%20temple%20at%20Gokaran.jpg" alt="Stepped stone temple roof with a golden finial" onerror="this.remove()"></div>
+              </div>
+            <div class="ctrl" hidden><button class="prev" type="button" aria-label="Previous photo">&#8249;</button><span class="count" aria-live="polite">1 / 2</span><button class="next" type="button" aria-label="Next photo">&#8250;</button></div>
+          </figure>
+          <div class="reveal">
+            <h3>Mahabaleshwar Temple</h3>
+            <p>The town's most revered shrine, built in the Dravidian style and visited by pilgrims for centuries. Start here in the quiet of the morning, and walk to the nearby Mahaganapati Temple afterwards.</p>
+            <p class="meta">Dress modestly and leave your footwear outside.</p>
+          </div>
+        </article>
+
+        <article class="row">
+          <figure class="gallery">
+            <div class="track" tabindex="0" role="group" aria-label="Om Beach in Gokarna photos">
+              <div class="slide">
+                <svg viewBox="0 0 400 500" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+              <defs><linearGradient id="g2" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0B1724"/><stop offset="1" stop-color="#2E5B5A"/></linearGradient></defs>
+              <rect width="400" height="500" fill="url(#g2)"/>
+              <circle cx="290" cy="150" r="34" fill="#F4E3BE" opacity=".9"/>
+              <path d="M0 330c90-50 190-20 260 10s110-10 140-50v210H0z" fill="#E6D3AA"/>
+              <path d="M0 330c90-50 190-20 260 10s110-10 140-50" fill="none" stroke="#F4EFE4" stroke-width="4" opacity=".7"/>
+              <path d="M0 410c80-40 160 0 240 20s120-10 160-30v100H0z" fill="#C9B07E"/>
+              <path d="M0 250c60-30 110-40 150-10-30 20-90 30-150 40z" fill="#07111B"/>
+            </svg>
+                <img class="photo" src="https://s7ap1.scene7.com/is/image/incredibleindia/om-beach-gokarna-karnataka-city-ff?qlt=90&wid=1920" alt="Aerial view of a curved turquoise bay and a rocky headland" loading="lazy" onerror="this.remove()">
+              </div>
+              <div class="slide"><svg viewBox="0 0 400 500" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><defs><linearGradient id="o2" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0B1724"/><stop offset=".65" stop-color="#B08D57"/></linearGradient></defs><rect width="400" height="500" fill="url(#o2)"/><circle cx="200" cy="300" r="52" fill="#F4E3BE" opacity=".92"/><rect y="320" width="400" height="180" fill="#2E5B5A"/><path d="M150 345h100M165 365h70M180 385h40" stroke="#F4E3BE" stroke-width="3" opacity=".5"/><g fill="#07111B"><path d="M130 352h140l-24 22h-92z"/><path d="M200 352V272l46 70z"/></g></svg><img class="photo" src="https://framerusercontent.com/images/OG3LkcAMKDc34uxqU3ReQOWobE.webp" alt="Aerial view of a long sandy beach with rocks and green hills" onerror="this.remove()"></div>
+              </div>
+            <div class="ctrl" hidden><button class="prev" type="button" aria-label="Previous photo">&#8249;</button><span class="count" aria-live="polite">1 / 2</span><button class="next" type="button" aria-label="Next photo">&#8250;</button></div>
+          </figure>
+          <div class="reveal">
+            <h3>Om Beach</h3>
+            <p>Two curved bays that meet in the shape of the sacred syllable Om. Walk the full length of the sand, then settle at a shack for lunch with the water in front of you.</p>
+            <p class="meta">Swim close to the shore and stay out of rough water.</p>
+          </div>
+        </article>
+
+        <article class="row">
+          <figure class="gallery">
+            <div class="track" tabindex="0" role="group" aria-label="Mirjan Fort near Gokarna photos">
+              <div class="slide">
+                <svg viewBox="0 0 400 500" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+              <defs>
+                <linearGradient id="g3" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#14263A"/><stop offset=".75" stop-color="#B08D57"/></linearGradient>
+                <pattern id="m" width="28" height="16" patternUnits="userSpaceOnUse"><rect width="14" height="16" fill="#2A1F1C"/></pattern>
+              </defs>
+              <rect width="400" height="500" fill="url(#g3)"/>
+              <circle cx="290" cy="160" r="34" fill="#F4E3BE" opacity=".9"/>
+              <g fill="#2A1F1C">
+                <rect x="30" y="300" width="340" height="140"/>
+                <rect x="30" y="284" width="340" height="16" fill="url(#m)"/>
+                <rect x="20" y="220" width="80" height="220"/><rect x="20" y="204" width="80" height="16" fill="url(#m)"/>
+                <rect x="300" y="220" width="80" height="220"/><rect x="300" y="204" width="80" height="16" fill="url(#m)"/>
+              </g>
+              <path d="M170 440v-70q30-50 60 0v70z" fill="#B08D57"/>
+              <rect y="440" width="400" height="60" fill="#2E5B5A"/>
+              <path d="M40 460h320M80 480h240" stroke="#F4E3BE" stroke-width="2" opacity=".35"/>
+            </svg>
+                <img class="photo" src="https://images.unsplash.com/photo-1599733967839-4dbc05dd3acf?auto=format&fit=crop&w=1920&q=90" alt="Moss-covered laterite bastion and wall of Mirjan Fort" loading="lazy" onerror="this.remove()">
+              </div>
+              <div class="slide"><svg viewBox="0 0 400 500" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><rect width="400" height="500" fill="#B08D57"/><path d="M40 500V120h40v-20h40v20h40v-20h40v20h40v-20h40v20h40v-20h40v20v380z" fill="#2A1F1C"/><path d="M130 500V300q70-110 140 0v200z" fill="#E6D3AA"/><path d="M110 500h180M120 480h160M130 460h140" stroke="#B08D57" stroke-width="3"/></svg><img class="photo" src="https://jetsetterweb.wordpress.com/wp-content/uploads/2022/09/img_20170501_070530_0031.jpg?w=1600" alt="Aerial view of Mirjan Fort and green fields beside a river" onerror="this.remove()"></div>
+              <div class="slide"><svg viewBox="0 0 400 500" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><defs><linearGradient id="m3" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1D3A47"/><stop offset="1" stop-color="#E6D3AA"/></linearGradient></defs><rect width="400" height="500" fill="url(#m3)"/><circle cx="110" cy="230" r="40" fill="#F4E3BE" opacity=".9"/><g fill="#2A1F1C"><path d="M220 360V240h20v-16h16v16h20v-16h16v16h20v-16h16v16h20v-16h16v16h16v120z"/><rect y="320" width="240" height="40"/></g><rect y="360" width="400" height="140" fill="#2E5B5A"/><rect x="220" y="372" width="160" height="80" fill="#2A1F1C" opacity=".35"/></svg><img class="photo" src="https://images.unsplash.com/photo-1599733967839-4dbc05dd3acf?auto=format&fit=crop&w=1920&q=90" alt="Walls, bastions and a stepped well inside Mirjan Fort" onerror="this.remove()"></div>
+            </div>
+            <div class="ctrl" hidden><button class="prev" type="button" aria-label="Previous photo">&#8249;</button><span class="count" aria-live="polite">1 / 3</span><button class="next" type="button" aria-label="Next photo">&#8250;</button></div>
+          </figure>
+          <div class="reveal">
+            <h3>Mirjan Fort</h3>
+            <p>A 16th-century laterite fort built by Rani Chennabhairadevi, the Pepper Queen. Double walls and a moat still surround it, and its out-of-the-way location keeps most crowds away.</p>
+            <p class="meta">About 22 km from Gokarna. Take a Kumta-bound bus or an auto, then walk half a kilometre from the highway.</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="plan" id="plan">
+    <div class="wrap">
+      <h2>Your weekend, day by day</h2>
+      <div class="days">
+        <div class="day reveal"><h3>Friday night</h3><p>Board the overnight bus from Hyderabad and sleep through most of the road.</p></div>
+        <div class="day reveal"><h3>Saturday</h3><p>Reach Gokarna in the morning and visit the temple. Walk the cliff path from Kudle to Om Beach and stay for the sunset.</p></div>
+        <div class="day reveal"><h3>Sunday</h3><p>Ride out to Mirjan Fort, about 22 km away, then have a slow lunch by the sea before the bus back.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="tip" aria-labelledby="tip-title">
+    <div class="wrap">
+      <div class="box reveal">
+        <h2 id="tip-title">Getting there from Hyderabad</h2>
+        <p>No direct train reaches Gokarna, so most weekend travellers take the overnight bus. It covers about 650 km in roughly 12 to 13 hours.</p>
+        <p>Leave on Friday evening, get down at Gokarna Cross, and take an auto into town. Avoid the monsoon months, when heavy rain makes the road journey risky.</p>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    
+    <p>Travel details come from public route guides. Check bus timings and conditions before you go.</p>
+    <p>Photo sources: <a href="https://www.swasya.com/blog/best-places-for-bike-ride-from-bangalore">Om Beach hero (Swasya)</a>; <a href="https://commons.wikimedia.org/wiki/File:Mahabaleshwara_Temple.JPG">temple photo by Vedamurthy.j</a> and <a href="https://commons.wikimedia.org/wiki/File:Dravidian_style_Gopura_of_Mahabaleshwar_temple_at_Gokaran.jpg">temple photo by Nvvchar (CC BY-SA 3.0)</a>; <a href="https://www.incredibleindia.gov.in/en/karnataka/gokarna">Om Beach (Incredible India)</a>; <a href="https://getnofilter.com/en/spot/mirjan-fort-in-india">Mirjan Fort</a> and <a href="https://jetsetterweb.wordpress.com/2022/09/14/banavasi-to-the-north-of-the-south-in-search-of-the-ancient-city/">fort landscape (Jetsetterweb)</a>.</p>
+  </div>
+</footer>
+<!-- After adding photos, add a credit line in the footer, e.g. "Photos: Name via Unsplash". -->
+
+<script>
+(function(){
+  var d=document,root=d.documentElement,bar=d.getElementById('bar'),hero=d.querySelector('.hero');
+  /* Sticky bar appears once the hero has scrolled away */
+  if('IntersectionObserver' in window){
+    new IntersectionObserver(function(e){bar.classList.toggle('on',!e[0].isIntersecting)},{threshold:.1}).observe(hero);
+  }
+  /* Photo galleries: arrows, counter, and hiding controls when only one photo loads */
+  d.querySelectorAll('.gallery').forEach(function(g){
+    var tr=g.querySelector('.track'),cnt=g.querySelector('.count'),ctrl=g.querySelector('.ctrl');
+    function upd(){var n=tr.children.length;ctrl.hidden=n<2;cnt.textContent=(Math.round(tr.scrollLeft/tr.clientWidth)+1)+' / '+n}
+    function go(dir){
+      var w=tr.clientWidth,end=tr.scrollLeft+w>=tr.scrollWidth-4;
+      if(dir>0&&end)tr.scrollTo({left:0,behavior:'smooth'});
+      else if(dir<0&&tr.scrollLeft<4)tr.scrollTo({left:tr.scrollWidth,behavior:'smooth'});
+      else tr.scrollBy({left:dir*w,behavior:'smooth'});
+    }
+    g.querySelector('.prev').addEventListener('click',function(){go(-1)});
+    g.querySelector('.next').addEventListener('click',function(){go(1)});
+    tr.addEventListener('scroll',upd,{passive:true});
+    new MutationObserver(upd).observe(tr,{childList:true});
+    addEventListener('load',upd);upd();
+  });
+
+  if(!root.classList.contains('js'))return;
+
+  /* Reveal on scroll: text fades up, images open from a frame */
+  var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}})},{threshold:.15});
+  d.querySelectorAll('.reveal,.row figure').forEach(function(el){io.observe(el)});
+
+  /* Parallax and scroll progress */
+  var content=d.getElementById('top'),figs=[].slice.call(d.querySelectorAll('.row figure')),ticking=false;
+  function frame(){
+    var y=scrollY,h=innerHeight;
+    if(y<h*1.2){
+      hero.style.setProperty('--hy',(y*.25)+'px');
+      content.style.setProperty('--ty',(-y*.12)+'px');
+      content.style.setProperty('--to',Math.max(0,1-y/(h*.7)));
+    }
+    figs.forEach(function(f){
+      var r=f.getBoundingClientRect();if(r.bottom<0||r.top>h)return;
+      f.style.setProperty('--py',(((r.top+r.height/2-h/2)/h)*-40)+'px');
+    });
+    bar.style.setProperty('--p',y/Math.max(1,root.scrollHeight-h));
+    ticking=false;
+  }
+  addEventListener('scroll',function(){if(!ticking){ticking=true;requestAnimationFrame(frame)}},{passive:true});
+  frame();
+
+  /* Mouse devices only: 3D tilt on images */
+  if(!matchMedia('(hover:hover) and (pointer:fine)').matches)return;
+  figs.forEach(function(f){
+    f.addEventListener('pointermove',function(e){
+      var r=f.getBoundingClientRect(),x=(e.clientX-r.left)/r.width,y=(e.clientY-r.top)/r.height;
+      f.style.transform='perspective(900px) rotateX('+((.5-y)*8)+'deg) rotateY('+((x-.5)*10)+'deg)';
+      f.style.setProperty('--gx',x*100+'%');f.style.setProperty('--gy',y*100+'%');
+    });
+    f.addEventListener('pointerleave',function(){f.style.transform=''});
+  });
+})();
+</script>
+</body>
+</html>
+
+
+
+
+
+
+
